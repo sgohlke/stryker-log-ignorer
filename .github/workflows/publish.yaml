@@ -50,7 +50,7 @@ jobs:
           node-version: '24.x'
           registry-url: https://registry.npmjs.org/
       - run: npm ci --ignore-scripts
-      - run: npm publish --provenance --access public
+      - run: npm deprecate @sgohlke/stryker-log-ignorer "Will no longer be maintained. Use at your own risk!"
 
   publish-jsr:
     runs-on: ubuntu-latest
